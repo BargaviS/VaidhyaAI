@@ -23,7 +23,7 @@ class APIConfig:
     gemini_key: str = field(
         default_factory=lambda: os.getenv("GEMINI_API_KEY", "")
     )
-    model_name: str = "gemini-2.0-flash"
+    model_name: str = "gemini-1.5-flash"
     max_tokens: int = 1024
     temperature: float = 0.2          # Low = consistent medical answers
     request_timeout: int = 30         # seconds
